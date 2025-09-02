@@ -1,0 +1,76 @@
+main {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #a9a1b8;
+  background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+form{
+  display: inline-flex;
+}
+
+.box {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+.heading {
+  display: block;
+  font-size: 2em;
+  border-radius: 10px;
+  color: #fff;
+  padding: 10px;
+  background-color: #a683e3;
+  text-align: center;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0px;
+}
+
+
+li {
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  flex: 1;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.markdone{
+    text-decoration: line-through;
+    text-decoration-color: #ef0736;
+
+}
